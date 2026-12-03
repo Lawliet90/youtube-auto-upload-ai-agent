@@ -1,0 +1,21 @@
+# Kredensial Google — JANGAN PERNAH di-commit
+client_secret.json
+token.json
+.env
+
+# Video dan hasil kerja agent
+videos/
+*/done/
+*/failed/
+*.mp4
+*.mov
+*.mkv
+*.webm
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+upload_log.jsonl
+agent_state.json
